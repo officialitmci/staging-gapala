@@ -1,0 +1,604 @@
+.approval-gadai-detail-page {
+    --agd-surface: #ffffff;
+    --agd-surface-muted: #f8f9fa;
+    --agd-surface-soft: #f8fbff;
+    --agd-border: #e9ecef;
+    --agd-border-strong: #dbe7f6;
+    --agd-text: #212529;
+    --agd-text-muted: #6c757d;
+    --agd-primary: #0d6efd;
+    --agd-primary-soft: #eff6ff;
+    --agd-success: #198754;
+    --agd-success-soft: #d1fae5;
+    --agd-danger: #dc3545;
+    --agd-danger-soft: #fee2e2;
+    --agd-info: #0dcaf0;
+    --agd-info-soft: #e0f2fe;
+    --agd-shadow: 0 14px 32px rgba(13, 110, 253, 0.08);
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page {
+    --agd-surface: #1e2634;
+    --agd-surface-muted: #263042;
+    --agd-surface-soft: #202b3b;
+    --agd-border: #344054;
+    --agd-border-strong: #3b4b67;
+    --agd-text: #e5edf7;
+    --agd-text-muted: #9fb0c7;
+    --agd-primary: #6ea8fe;
+    --agd-primary-soft: #233148;
+    --agd-success: #5dd39e;
+    --agd-success-soft: #18372b;
+    --agd-danger: #ff8b8b;
+    --agd-danger-soft: #432428;
+    --agd-info: #67d7f5;
+    --agd-info-soft: #173846;
+    --agd-shadow: 0 18px 38px rgba(0, 0, 0, 0.28);
+}
+
+.approval-gadai-detail-page .detail-section {
+    background: var(--agd-surface);
+    border: 1px solid var(--agd-border);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.approval-gadai-detail-page .section-title {
+    border-bottom: 2px solid var(--agd-primary);
+    color: var(--agd-text);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+}
+
+.approval-gadai-detail-page .info-label {
+    color: var(--agd-text-muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.approval-gadai-detail-page .info-value {
+    color: var(--agd-text);
+    font-size: 14px;
+}
+
+.approval-gadai-detail-page .status-badge {
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 16px;
+}
+
+.approval-gadai-detail-page .status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.approval-gadai-detail-page .status-approved {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.approval-gadai-detail-page .status-rejected {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.approval-gadai-detail-page .status-revision_requested {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.approval-gadai-detail-page .status-canceled {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .status-pending {
+    background-color: #4a3f19;
+    color: #ffe08a;
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .status-approved {
+    background-color: #193528;
+    color: #85e0b6;
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .status-rejected {
+    background-color: #48272a;
+    color: #ffb4b4;
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .status-revision_requested {
+    background-color: #1d3650;
+    color: #9fd3ff;
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .status-canceled {
+    background-color: #353d4a;
+    color: #c4ccd7;
+}
+
+.approval-gadai-detail-page .ktp-preview,
+.approval-gadai-detail-page .collateral-image {
+    border: 1px solid var(--agd-border);
+    border-radius: 8px;
+}
+
+.approval-gadai-detail-page .ktp-preview {
+    max-width: 200px;
+}
+
+.approval-gadai-detail-page .collateral-image {
+    margin-bottom: 10px;
+    margin-right: 10px;
+    max-width: 150px;
+}
+
+.approval-gadai-detail-page .timeline {
+    margin-left: 0;
+    padding-left: 0;
+    position: relative;
+}
+
+.approval-gadai-detail-page .timeline-item {
+    padding-bottom: 24px;
+    padding-left: 28px;
+    position: relative;
+    width: 100%;
+}
+
+.approval-gadai-detail-page .timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.approval-gadai-detail-page .timeline-item::before {
+    background: var(--agd-border);
+    bottom: 0;
+    content: "";
+    left: 5px;
+    position: absolute;
+    top: 20px;
+    width: 2px;
+}
+
+.approval-gadai-detail-page .timeline-item:last-child::before {
+    display: none;
+}
+
+.approval-gadai-detail-page .timeline-dot {
+    background: var(--agd-primary);
+    border: 2px solid var(--agd-surface);
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px var(--agd-primary);
+    height: 12px;
+    left: 0;
+    position: absolute;
+    top: 4px;
+    width: 12px;
+    z-index: 1;
+}
+
+.approval-gadai-detail-page .timeline-dot.approved {
+    background: var(--agd-success);
+    box-shadow: 0 0 0 2px var(--agd-success);
+}
+
+.approval-gadai-detail-page .timeline-dot.rejected {
+    background: var(--agd-danger);
+    box-shadow: 0 0 0 2px var(--agd-danger);
+}
+
+.approval-gadai-detail-page .timeline-dot.revision {
+    background: var(--agd-info);
+    box-shadow: 0 0 0 2px var(--agd-info);
+}
+
+.approval-gadai-detail-page .timeline-content {
+    width: 100%;
+}
+
+.approval-gadai-detail-page .read-only-field {
+    background-color: var(--agd-surface-muted);
+    border: 1px solid var(--agd-border);
+    border-radius: 4px;
+    color: var(--agd-text);
+    display: block;
+    padding: 8px 12px;
+    width: 100%;
+}
+
+.approval-gadai-detail-page .customer-quality-panel {
+    background: var(--agd-surface-muted);
+    border: 1px solid var(--agd-border);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.approval-gadai-detail-page .customer-quality-badge {
+    border-radius: 999px;
+    display: inline-flex;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    padding: 8px 12px;
+}
+
+.approval-gadai-detail-page .customer-quality-meta {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: min(100%, 360px);
+}
+
+.approval-gadai-detail-page .customer-quality-scale {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.approval-gadai-detail-page .quality-scale-item {
+    align-items: center;
+    background: var(--agd-surface);
+    border: 1px solid var(--agd-border);
+    border-radius: 8px;
+    color: var(--agd-text-muted);
+    display: flex;
+    gap: 8px;
+    min-width: 0;
+    padding: 8px 10px;
+}
+
+.approval-gadai-detail-page .quality-scale-item.active {
+    border-color: var(--agd-text);
+    color: var(--agd-text);
+    font-weight: 700;
+}
+
+.approval-gadai-detail-page .quality-scale-dot {
+    border-radius: 999px;
+    flex: 0 0 auto;
+    height: 10px;
+    width: 10px;
+}
+
+.approval-gadai-detail-page .quality-scale-label {
+    overflow-wrap: anywhere;
+}
+
+.approval-gadai-detail-page .quality-excellent {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.approval-gadai-detail-page .quality-attention {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.approval-gadai-detail-page .quality-slow {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.approval-gadai-detail-page .quality-doubtful {
+    background: #fed7aa;
+    color: #c2410c;
+}
+
+.approval-gadai-detail-page .quality-bad {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.approval-gadai-detail-page .quality-unknown {
+    background: #e9ecef;
+    color: #495057;
+}
+
+.approval-gadai-detail-page .transaction-type-banner {
+    background: linear-gradient(135deg, var(--agd-primary-soft) 0%, var(--agd-surface-soft) 100%);
+    border: 1px solid var(--agd-border-strong);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.approval-gadai-detail-page .transaction-type-icon {
+    align-items: center;
+    background: var(--agd-primary);
+    border-radius: 12px;
+    color: #fff;
+    display: inline-flex;
+    font-size: 24px;
+    height: 48px;
+    justify-content: center;
+    width: 48px;
+}
+
+.approval-gadai-detail-page .summary-card {
+    background: var(--agd-surface);
+    border: 1px solid var(--agd-border);
+    border-radius: 10px;
+    height: 100%;
+    padding: 16px;
+}
+
+.approval-gadai-detail-page .summary-card-label,
+.approval-gadai-detail-page .summary-card-note {
+    color: var(--agd-text-muted);
+}
+
+.approval-gadai-detail-page .summary-card-label {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.approval-gadai-detail-page .summary-card-value {
+    color: var(--agd-text);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.approval-gadai-detail-page .summary-card-note {
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.approval-gadai-detail-page .comparison-list,
+.approval-gadai-detail-page .calculation-flow,
+.approval-gadai-detail-page .financial-meta-list {
+    display: grid;
+    gap: 10px;
+}
+
+.approval-gadai-detail-page .comparison-item {
+    background: var(--agd-surface);
+    border: 1px solid var(--agd-border);
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.approval-gadai-detail-page .comparison-item-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.approval-gadai-detail-page .comparison-item-title {
+    color: var(--agd-text);
+    font-weight: 600;
+}
+
+.approval-gadai-detail-page .comparison-item-change {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.approval-gadai-detail-page .comparison-item-change.positive {
+    color: var(--agd-success);
+}
+
+.approval-gadai-detail-page .comparison-item-change.negative {
+    color: var(--agd-danger);
+}
+
+.approval-gadai-detail-page .comparison-values {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.approval-gadai-detail-page .comparison-value-label {
+    color: var(--agd-text-muted);
+    display: block;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.approval-gadai-detail-page .comparison-value-number {
+    color: var(--agd-text);
+    font-weight: 700;
+}
+
+.approval-gadai-detail-page .sticky-sidebar {
+    position: sticky;
+    top: 24px;
+}
+
+.approval-gadai-detail-page .financial-panel {
+    background: linear-gradient(180deg, var(--agd-surface) 0%, var(--agd-surface-soft) 100%);
+    border: 1px solid var(--agd-border-strong);
+    box-shadow: var(--agd-shadow);
+}
+
+.approval-gadai-detail-page .financial-hero {
+    background: linear-gradient(135deg, var(--agd-primary) 0%, #3b82f6 100%);
+    border-radius: 12px;
+    color: #fff;
+    margin-bottom: 18px;
+    padding: 18px;
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .financial-hero {
+    background: linear-gradient(135deg, #365b93 0%, #233f67 100%);
+}
+
+.approval-gadai-detail-page .financial-hero-label {
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+    opacity: 0.8;
+    text-transform: uppercase;
+}
+
+.approval-gadai-detail-page .financial-hero-value {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.approval-gadai-detail-page .financial-hero-note {
+    font-size: 13px;
+    margin-top: 8px;
+    opacity: 0.9;
+}
+
+.approval-gadai-detail-page .financial-kpis {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 18px;
+}
+
+.approval-gadai-detail-page .financial-kpi {
+    background: var(--agd-surface);
+    border: 1px solid var(--agd-border);
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.approval-gadai-detail-page .financial-kpi-label {
+    color: var(--agd-text-muted);
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.approval-gadai-detail-page .financial-kpi-value {
+    color: var(--agd-text);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.approval-gadai-detail-page .flow-step {
+    align-items: flex-start;
+    background: var(--agd-surface);
+    border: 1px solid var(--agd-border);
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+    padding: 14px;
+}
+
+.approval-gadai-detail-page .flow-step-icon {
+    align-items: center;
+    border-radius: 10px;
+    display: inline-flex;
+    flex-shrink: 0;
+    font-weight: 700;
+    height: 36px;
+    justify-content: center;
+    width: 36px;
+}
+
+.approval-gadai-detail-page .flow-step.plus .flow-step-icon {
+    background: var(--agd-success-soft);
+    color: var(--agd-success);
+}
+
+.approval-gadai-detail-page .flow-step.minus .flow-step-icon {
+    background: var(--agd-danger-soft);
+    color: var(--agd-danger);
+}
+
+.approval-gadai-detail-page .flow-step.neutral .flow-step-icon {
+    background: var(--agd-info-soft);
+    color: #0369a1;
+}
+
+.approval-gadai-detail-page .flow-step.total .flow-step-icon {
+    background: var(--agd-primary-soft);
+    color: var(--agd-primary);
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .flow-step.neutral .flow-step-icon {
+    color: var(--agd-info);
+}
+
+.approval-gadai-detail-page .flow-step-title {
+    color: var(--agd-text);
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.approval-gadai-detail-page .flow-step-note {
+    color: var(--agd-text-muted);
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.approval-gadai-detail-page .flow-step-value {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.approval-gadai-detail-page .flow-step.plus .flow-step-value {
+    color: var(--agd-success);
+}
+
+.approval-gadai-detail-page .flow-step.minus .flow-step-value {
+    color: var(--agd-danger);
+}
+
+.approval-gadai-detail-page .flow-step.neutral .flow-step-value {
+    color: #0369a1;
+}
+
+.approval-gadai-detail-page .flow-step.total .flow-step-value {
+    color: var(--agd-primary);
+}
+
+[data-bs-theme="dark"] .approval-gadai-detail-page .flow-step.neutral .flow-step-value {
+    color: var(--agd-info);
+}
+
+.approval-gadai-detail-page .financial-meta-item {
+    border-bottom: 1px dashed var(--agd-border-strong);
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+.approval-gadai-detail-page .financial-meta-item:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.approval-gadai-detail-page .financial-meta-label {
+    color: var(--agd-text-muted);
+    font-size: 13px;
+}
+
+.approval-gadai-detail-page .financial-meta-value {
+    color: var(--agd-text);
+    font-weight: 600;
+    text-align: right;
+}
+
+@media (max-width: 991.98px) {
+    .approval-gadai-detail-page .sticky-sidebar {
+        position: static;
+        top: auto;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .approval-gadai-detail-page .comparison-values,
+    .approval-gadai-detail-page .customer-quality-meta,
+    .approval-gadai-detail-page .financial-kpis {
+        grid-template-columns: 1fr;
+    }
+
+    .approval-gadai-detail-page .customer-quality-scale {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

@@ -1,0 +1,37 @@
+/* Fix: Show dark logo when dark mode is enabled */
+:is([data-layout=vertical], [data-layout=semibox])[data-bs-theme=dark] .logo-dark {
+  display: inline-block !important;
+}
+:is([data-layout=vertical], [data-layout=semibox])[data-bs-theme=dark] .logo-light {
+  display: none !important;
+}
+/* Fix: Show dark logo when dark mode is enabled with gradient sidebar */
+:is([data-layout=vertical], [data-layout=semibox])[data-bs-theme=dark]:is([data-sidebar=gradient], [data-sidebar=gradient-2], [data-sidebar=gradient-3], [data-sidebar=gradient-4]) .logo-dark {
+  display: inline-block !important;
+}
+:is([data-layout=vertical], [data-layout=semibox])[data-bs-theme=dark]:is([data-sidebar=gradient], [data-sidebar=gradient-2], [data-sidebar=gradient-3], [data-sidebar=gradient-4]) .logo-light {
+  display: none !important;
+}
+/* Fix: Show dark logo when dark mode is enabled with detached layout */
+@media (min-width: 1024.1px) {
+  [data-layout=vertical][data-bs-theme=dark][data-layout-style=detached]:is([data-sidebar=light], [data-sidebar=dark], [data-sidebar=gradient], [data-sidebar=gradient-2], [data-sidebar=gradient-3], [data-sidebar=gradient-4]) .logo-dark {
+    display: inline-block !important;
+  }
+  [data-layout=vertical][data-bs-theme=dark][data-layout-style=detached]:is([data-sidebar=light], [data-sidebar=dark], [data-sidebar=gradient], [data-sidebar=gradient-2], [data-sidebar=gradient-3], [data-sidebar=gradient-4]) .logo-light {
+    display: none !important;
+  }
+}
+/* Fix: Show dark logo when dark mode is enabled with twocolumn layout */
+[data-layout=twocolumn][data-bs-theme=dark] .app-menu .navbar-brand-box .logo-dark {
+  display: block !important;
+}
+[data-layout=twocolumn][data-bs-theme=dark] .app-menu .navbar-brand-box .logo-light {
+  display: none !important;
+}
+/* Fix: Show dark logo when dark mode is enabled with semibox layout and hidden sidebar */
+[data-layout=semibox][data-sidebar-visibility=hidden][data-bs-theme=dark] .logo-dark {
+  display: inline-block !important;
+}
+[data-layout=semibox][data-sidebar-visibility=hidden][data-bs-theme=dark] .logo-light {
+  display: none !important;
+}

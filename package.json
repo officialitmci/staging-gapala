@@ -1,0 +1,24 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "reset": "php artisan migrate:refresh --seed",
+        "ngrok": "ngrok http --url=https://sunbird-premium-puma.ngrok-free.app 8000",
+        "format": "prettier --write \"resources/**/*.blade.php\" \"app/**/*.php\" \"routes/**/*.php\" \"config/**/*.php\" \"database/**/*.php\" \"resources/**/*.{js,ts,css,scss,vue}\"",
+    "format:check": "prettier --check \"resources/**/*.blade.php\" \"app/**/*.php\" \"routes/**/*.php\" \"config/**/*.php\" \"database/**/*.php\" \"resources/**/*.{js,ts,css,scss,vue}\""
+    },
+    "devDependencies": {
+        "@prettier/plugin-php": "^0.24.0",
+        "axios": "^1.6.0",
+        "concurrently": "7.6.0",
+        "laravel-vite-plugin": "0.7.5",
+        "prettier": "^3.8.1",
+        "prettier-plugin-blade": "^2.1.21",
+        "tailwindcss": "3.3.5",
+        "vite": "4.5.0"
+    },
+    "dependencies": {
+        "puppeteer": "19.11.1"
+    }
+}
